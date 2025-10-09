@@ -1,0 +1,279 @@
+Gene_ID	Description	Average_Count
+Tc.A.H.Bin_CTG000117	hypothetical protein, conserved	0.666667
+Tc.A.H.Bin_CTG000345	hypothetical protein, conserved	2.72131
+Tc.A.H.Bin_CTG000131	retrotransposon hot spot (RHS) protein, putative	111.071
+Tc.A.H.Bin_CTG000118	expression site-associated gene 3 (ESAG3)-like protein	3.375
+Tc.A.H.Bin_CTG000098	hypothetical protein, conserved	13.5
+Tc.A.H.Bin_CTG000132	expression site-associated gene 2 (ESAG2) protein, putative	240
+Tc.A.H.Bin_CTG000099	Invariant surface glycoprotein, putative	212.733
+Tc.A.H.Bin_CTG000360	Endonuclease-reverse transcriptase, putative	204.361
+Tc.A.H.Bin_CTG000347	histone H4, putative	189.208
+Tc.A.H.Bin_CTG000133	unspecified product	478.333
+Tc.A.H.pschr_01	Adenylate and Guanylate cyclase catalytic domain containing protein, putative	344.574
+Tc.A.H.Bin_CTG000361	ATP-dependent DEAH-box RNA helicase, putative	133.478
+Tc.A.H.Bin_CTG000348	unspecified product	0
+Tc.A.H.pschr_02	40S ribosomal protein S13, putative	488.233
+Tc.A.H.Bin_CTG000362	expression site-associated gene 2 (ESAG2) protein, putative	2
+Tc.A.H.Bin_CTG000349	Trypanosome variant surface glycoprotein (A-type), putative	415.917
+Tc.A.H.pschr_03	Peptidase family M1, putative	892.027
+Tc.A.H.pschr_04	hypothetical protein, conserved	477.827
+Tc.A.H.Bin_CTG000364	variant surface glycoprotein (VSG, atypical), putative	17.566
+Tc.A.H.Bin_CTG000150	variant surface glycoprotein (VSG, atypical), putative	0
+Tc.A.H.Bin_CTG000137	dynein heavy chain, cytosolic, putative	127.25
+Tc.A.H.pschr_05	hypothetical protein, conserved	410.433
+Tc.A.H.Bin_CTG000151	expression site-associated gene 2 (ESAG2) protein, putative	93.4
+Tc.A.H.Bin_CTG000138	variant surface glycoprotein (VSG, atypical), putative	70.7143
+Tc.A.H.pschr_06	hypothetical protein, conserved	627.037
+Tc.A.H.Bin_CTG000139	Trypanosomal VSG domain containing protein, putative	2
+Tc.A.H.pschr_07	hypothetical protein, conserved	720.692
+Tc.A.H.Bin_CTG000153	expression site-associated gene 2 (ESAG2) protein, putative	0
+Tc.A.H.pschr_08	hypothetical protein, conserved	478.939
+Tc.A.H.pschr_09	expression site-associated gene (ESAG) protein, putative	626.485
+Tc.A.H.Bin_CTG000155	ATP-dependent DEAH-box RNA helicase, putative	23.3333
+Tc.A.H.Bin_CTG000156	expression site-associated gene 3 (ESAG3)-like protein	12
+Tc.A.H.Bin_CTG000170	kinetoplast polyadenylation/uridylation factor 2	108.25
+Tc.A.H.Bin_CTG000157	expression site-associated gene (ESAG) protein, putative	197.5
+Tc.A.H.Bin_CTG000171	hypothetical protein, conserved	141.571
+Tc.A.H.Bin_CTG000158	hypothetical protein, conserved	0
+Tc.A.H.Bin_CTG000172	hypothetical protein, conserved	88.5
+Tc.A.H.Bin_CTG000173	variant surface glycoprotein (VSG, atypical), putative	5
+Tc.A.H.Bin_CTG000175	Reverse transcriptase (RNA-dependent DNA polymerase)/RNase H, putative	2337.83
+Tc.A.H.Bin_CTG000176	Tubulin C-terminal domain containing protein, putative	2253.75
+Tc.A.H.Bin_CTG000210	Hsp90 protein, putative	744.091
+Tc.A.H.Bin_CTG000177	Trypanosomal VSG domain containing protein, putative	14
+Tc.A.H.Bin_CTG000211	retrotransposon hot spot (RHS) protein, putative	183
+Tc.A.H.Bin_CTG000191	hypothetical protein, conserved	26.75
+Tc.A.H.Bin_CTG000178	hypothetical protein, conserved	1798.45
+Tc.A.H.Bin_CTG000212	hypothetical protein	563.273
+Tc.A.H.Bin_CTG000192	Adenylate and Guanylate cyclase catalytic domain containing protein, putative	755.391
+Tc.A.H.Bin_CTG000213	hypothetical protein, conserved	498.615
+Tc.A.H.Bin_CTG000193	expression site-associated gene (ESAG) protein, putative	46.7143
+Tc.A.H.Bin_CTG000214	hypothetical protein, conserved	0
+Tc.A.H.Bin_CTG000194	Trypanosomal VSG domain containing protein, putative	610.111
+Tc.A.H.Bin_CTG000215	Trypanosomal VSG domain containing protein, putative	18
+Tc.A.H.Bin_CTG000001	expression site-associated gene 2 (ESAG2) protein, putative	432.81
+Tc.A.H.Bin_CTG000216	Trypanosomal VSG domain containing protein, putative	16
+Tc.A.H.Bin_CTG000196	variant surface glycoprotein (VSG, atypical), putative	20
+Tc.A.H.Bin_CTG000002	hypothetical protein, conserved	1540.67
+Tc.A.H.Bin_CTG000197	expression site-associated gene 2 (ESAG2) protein, putative	2.75
+Tc.A.H.Bin_CTG000003	hypothetical protein, conserved	239.978
+Tc.A.H.Bin_CTG000218	hypothetical protein, conserved	0
+Tc.A.H.Bin_CTG000004	hypothetical protein, conserved	58
+Tc.A.H.Bin_CTG000199	Trypanosomal VSG domain containing protein, putative	30
+Tc.A.H.Bin_CTG000005	hypothetical protein, conserved	812.524
+Tc.A.H.Bin_CTG000233	Trypanosomal VSG domain containing protein, putative	2
+Tc.A.H.Bin_CTG000006	Endonuclease-reverse transcriptase, putative	792.42
+Tc.A.H.Bin_CTG000020	hypothetical protein, conserved	72.35
+Tc.A.H.Bin_CTG000007	hypothetical protein, conserved	68.4091
+Tc.A.H.Bin_CTG000235	Trypanosomal VSG domain containing protein, putative	8
+Tc.A.H.Bin_CTG000008	Trypanosomal VSG domain containing protein, putative	116.357
+Tc.A.H.Bin_CTG000009	expression site-associated gene 2 (ESAG2) protein, putative	0
+Tc.A.H.Bin_CTG000237	expression site-associated gene 3 (ESAG3)-like protein	0
+Tc.A.H.Bin_CTG000023	variant surface glycoprotein (VSG, atypical), putative	0.933333
+Tc.A.H.Bin_CTG000238	hypothetical protein, conserved	88.625
+Tc.A.H.Bin_CTG000252	hypothetical protein, conserved	9.125
+Tc.A.H.Bin_CTG000239	variant surface glycoprotein (VSG, atypical), putative	0
+Tc.A.H.Bin_CTG000025	retrotransposon hot spot (RHS) protein, putative	18.6522
+Tc.A.H.Bin_CTG000253	hypothetical protein, conserved	316.889
+Tc.A.H.Bin_CTG000026	hypothetical protein, conserved	38.625
+Tc.A.H.Bin_CTG000027	AAA domain containing protein, putative	457.87
+Tc.A.H.Bin_CTG000040	Trypanosomal VSG domain containing protein, putative	19.8333
+Tc.A.H.Bin_CTG000255	hypothetical protein, conserved	0
+Tc.A.H.Bin_CTG000028	hypothetical protein	236.75
+Tc.A.H.Bin_CTG000041	Endonuclease-reverse transcriptase, putative	40.7
+Tc.A.H.Bin_CTG000256	MYND finger, putative	339.286
+Tc.A.H.Bin_CTG000029	retrotransposon hot spot (RHS) protein, putative	150.846
+Tc.A.H.Bin_CTG000042	hypothetical protein, conserved	1.66667
+Tc.A.H.Bin_CTG000043	Trypanosomal VSG domain containing protein, putative	0.285714
+Tc.A.H.Bin_CTG000258	variant surface glycoprotein (VSG), putative	15.5
+Tc.A.H.Bin_CTG000272	retrotransposon hot spot (RHS) protein, putative	220.462
+Tc.A.H.Bin_CTG000045	Endonuclease-reverse transcriptase, putative	29.3824
+Tc.A.H.Bin_CTG000273	ATP-dependent DEAH-box RNA helicase, putative	2
+Tc.A.H.Bin_CTG000046	hypothetical protein, conserved	2
+Tc.A.H.Bin_CTG000274	Endonuclease-reverse transcriptase, putative	90.8
+Tc.A.H.Bin_CTG000060	variant surface glycoprotein (VSG, atypical), putative	0.363636
+Tc.A.H.Bin_CTG000047	hypothetical protein, conserved	21.8667
+Tc.A.H.Bin_CTG000048	retrotransposon hot spot (RHS) protein, putative	170
+Tc.A.H.Bin_CTG000276	Adenylate and Guanylate cyclase catalytic domain containing protein, putative	12.6
+Tc.A.H.Bin_CTG000049	retrotransposon hot spot (RHS) protein, putative	156.4
+Tc.A.H.Bin_CTG000290	Trypanosomal VSG domain containing protein, putative	2800.6
+Tc.A.H.Bin_CTG000277	hypothetical protein, conserved	69.3333
+Tc.A.H.Bin_CTG000278	Trypanosomal VSG domain containing protein, putative	6.875
+Tc.A.H.Bin_CTG000312	variant surface glycoprotein (VSG, atypical), putative	25
+Tc.A.H.Bin_CTG000292	expression site-associated gene (ESAG) protein, putative	0.4
+Tc.A.H.Bin_CTG000313	Tubulin C-terminal domain containing protein, putative	1057.22
+Tc.A.H.Bin_CTG000293	Trypanosome variant surface glycoprotein (A-type), putative	294.5
+Tc.A.H.Bin_CTG000066	Trypanosomal VSG domain containing protein, putative	3
+Tc.A.H.Bin_CTG000314	hypothetical protein, conserved	627.143
+Tc.A.H.Bin_CTG000294	expression site-associated gene (ESAG) protein, putative	909.143
+Tc.A.H.Bin_CTG000100	expression site-associated gene 2 (ESAG2) protein, putative	0
+Tc.A.H.Bin_CTG000080	hypothetical protein, conserved	24.5833
+Tc.A.H.Bin_CTG000315	Trypanosomal VSG domain containing protein, putative	143
+Tc.A.H.Bin_CTG000101	Trypanosomal VSG domain containing protein, putative	4.27273
+Tc.A.H.Bin_CTG000081	retrotransposon hot spot (RHS) protein, putative	84.75
+Tc.A.H.Bin_CTG000296	Trypanosomal VSG domain containing protein, putative	297.25
+Tc.A.H.Bin_CTG000082	Retrotransposon hot spot protein, putative	34
+Tc.A.H.Bin_CTG000330	Reverse transcriptase (RNA-dependent DNA polymerase), putative	28.6667
+Tc.A.H.Bin_CTG000317	Domain of unknown function DUF59, putative	373.125
+Tc.A.H.Bin_CTG000083	hypothetical protein, conserved	171.333
+Tc.A.H.Bin_CTG000331	variant surface glycoprotein (VSG, atypical), putative	77.2
+Tc.A.H.Bin_CTG000318	hypothetical protein, conserved	44.25
+Tc.A.H.Bin_CTG000298	expression site-associated gene 2 (ESAG2) protein, putative	74.8095
+Tc.A.H.Bin_CTG000084	hypothetical protein, conserved	81.8182
+Tc.A.H.Bin_CTG000332	Trypanosome variant surface glycoprotein (A-type), putative	604.154
+Tc.A.H.Bin_CTG000319	hypothetical protein, conserved	0
+Tc.A.H.Bin_CTG000299	expression site-associated gene (ESAG) protein, putative	0.25
+Tc.A.H.Bin_CTG000105	trans-sialidase	128.733
+Tc.A.H.Bin_CTG000085	variant surface glycoprotein (VSG, atypical), putative	3.5
+Tc.A.H.Bin_CTG000333	hypothetical protein, conserved	291.238
+Tc.A.H.Bin_CTG000106	hypothetical protein, conserved	46.2857
+Tc.A.H.Bin_CTG000086	hypothetical protein, conserved	0
+Tc.A.H.Bin_CTG000334	variant surface glycoprotein (VSG, atypical), putative	197.488
+Tc.A.H.Bin_CTG000120	ATP-dependent DEAH-box RNA helicase, putative	6
+Tc.A.H.Bin_CTG000107	retrotransposon hot spot (RHS) protein, putative	348
+Tc.A.H.Bin_CTG000087	Trypanosomal VSG domain containing protein, putative	4
+Tc.A.H.Bin_CTG000335	translation initiation factor EIF-2b alpha subunit, putative	1043.5
+Tc.A.H.Bin_CTG000121	Trypanosomal VSG domain containing protein, putative	2
+Tc.A.H.Bin_CTG000108	variant surface glycoprotein (VSG, atypical), putative	62.2857
+Tc.A.H.Bin_CTG000088	variant surface glycoprotein (VSG, atypical), putative	0.666667
+Tc.A.H.Bin_CTG000336	Trypanosomal VSG domain containing protein, putative	75
+Tc.A.H.Bin_CTG000109	hypothetical protein, conserved	1
+Tc.A.H.Bin_CTG000089	expression site-associated gene 2 (ESAG2) protein, putative	30.8889
+Tc.A.H.Bin_CTG000350	variant surface glycoprotein (VSG), putative	85.4118
+Tc.A.H.Bin_CTG000337	hypothetical protein, conserved	182.689
+Tc.A.H.Bin_CTG000123	SecA DEAD-like domain containing protein, putative	0.666667
+Tc.A.H.Bin_CTG000351	Polyprenyl synthetase, putative	430.571
+Tc.A.H.Bin_CTG000338	expression site-associated gene 2 (ESAG2) protein, putative	140.8
+Tc.A.H.Bin_CTG000124	hypothetical protein, conserved	2.8
+Tc.A.H.Bin_CTG000352	MORN repeat, putative	312.065
+Tc.A.H.Bin_CTG000339	conserved protein	332.833
+Tc.A.H.Bin_CTG000353	variant surface glycoprotein (VSG, atypical), putative	49
+Tc.A.H.Bin_CTG000126	expression site-associated gene 2 (ESAG2) protein, putative	0
+Tc.A.H.Bin_CTG000354	phosphatidylinositol 4-kinase alpha, putative	153.296
+Tc.A.H.Bin_CTG000140	hypothetical protein, conserved	1
+Tc.A.H.Bin_CTG000127	variant surface glycoprotein (VSG, atypical), putative	1.8
+Tc.A.H.Bin_CTG000355	hypothetical protein	173.5
+Tc.A.H.Bin_CTG000141	ATP-dependent DEAH-box RNA helicase, putative	188.333
+Tc.A.H.Bin_CTG000356	hypothetical protein, conserved	60.3684
+Tc.A.H.pschr_10	eukaryotic translation initiation factor 5A, putative	636.574
+Tc.A.H.Bin_CTG000357	Reverse transcriptase (RNA-dependent DNA polymerase), putative	186.294
+Tc.A.H.Bin_CTG000143	hypothetical protein, conserved	144.083
+Tc.A.H.pschr_11	ADP-ribosylation factor GTPase activating protein, putative	558.856
+Tc.A.H.Bin_CTG000358	hypothetical protein, conserved	53.4211
+Tc.A.H.Bin_CTG000144	hypothetical protein, conserved	1091.11
+Tc.A.H.Bin_CTG000359	Endonuclease-reverse transcriptase, putative	317.229
+Tc.A.H.Bin_CTG000145	ATP-dependent DEAH-box RNA helicase, putative	196
+Tc.A.H.Bin_CTG000160	Trypanosomal VSG domain containing protein, putative	2
+Tc.A.H.Bin_CTG000147	Endonuclease-reverse transcriptase, putative	0
+Tc.A.H.Bin_CTG000161	hypothetical protein, conserved	229.333
+Tc.A.H.Bin_CTG000148	hypothetical protein, conserved	27
+Tc.A.H.Bin_CTG000162	retrotransposon hot spot (RHS) protein, putative	165.5
+Tc.A.H.Bin_CTG000149	retrotransposon hot spot (RHS) protein, putative	188.5
+Tc.A.H.Bin_CTG000163	Trypanosomal VSG domain containing protein, putative	37.2
+Tc.A.H.Bin_CTG000164	retrotransposon hot spot (RHS) protein, putative	52.3333
+Tc.A.H.Bin_CTG000165	amino acid transporter AATP5	44.2857
+Tc.A.H.Bin_CTG000166	hypothetical protein, conserved	185.696
+Tc.A.H.Bin_CTG000200	hypothetical protein	408.8
+Tc.A.H.Bin_CTG000180	hypothetical protein	289.333
+Tc.A.H.Bin_CTG000201	expression site-associated gene 2 (ESAG2) protein, putative	55.875
+Tc.A.H.Bin_CTG000181	Helicase associated domain (HA2), putative	49
+Tc.A.H.Bin_CTG000182	ATP-dependent DEAH-box RNA helicase, putative	0
+Tc.A.H.Bin_CTG000203	Helicase associated domain (HA2), putative	4
+Tc.A.H.Bin_CTG000183	expression site-associated gene 2 (ESAG2) protein, putative	0
+Tc.A.H.Bin_CTG000204	hypothetical protein, conserved	18.3333
+Tc.A.H.Bin_CTG000205	conserved protein, unknown function	76.6667
+Tc.A.H.Bin_CTG000206	hypothetical protein, conserved	20.5
+Tc.A.H.Bin_CTG000186	Cullin family/Cullin protein neddylation domain containing protein, putative	389.333
+Tc.A.H.Bin_CTG000220	hypothetical protein, conserved	39.75
+Tc.A.H.Bin_CTG000207	variant surface glycoprotein (VSG, atypical), putative	0
+Tc.A.H.Bin_CTG000187	endonuclease V, putative	476.8
+Tc.A.H.Bin_CTG000221	Trypanosomal VSG domain containing protein, putative	617.6
+Tc.A.H.Bin_CTG000208	Trypanosomal VSG domain containing protein, putative	2
+Tc.A.H.Bin_CTG000188	variant surface glycoprotein (VSG), putative	0
+Tc.A.H.Bin_CTG000222	Lipase (class 3), putative	94.4706
+Tc.A.H.Bin_CTG000189	Trypanosomal VSG domain containing protein, putative	0
+Tc.A.H.Bin_CTG000225	amino acid transporter 8, putative	168.667
+Tc.A.H.Bin_CTG000011	hypothetical protein, conserved	97.7895
+Tc.A.H.Bin_CTG000012	Trypanosome variant surface glycoprotein (A-type), putative	217.327
+Tc.A.H.Bin_CTG000240	variant surface glycoprotein (VSG, atypical), putative	20.8333
+Tc.A.H.Bin_CTG000227	hypothetical protein, conserved	57.5
+Tc.A.H.Bin_CTG000013	Endonuclease-reverse transcriptase, putative	43.5
+Tc.A.H.Bin_CTG000228	Retrotransposon hot spot protein, putative	198.833
+Tc.A.H.Bin_CTG000014	chaperone protein ClpB1, putative	438.459
+Tc.A.H.Bin_CTG000242	retrotransposon hot spot (RHS) protein, putative	749.333
+Tc.A.H.Bin_CTG000229	expression site-associated gene 2 (ESAG2) protein, putative	3.25
+Tc.A.H.Bin_CTG000015	endosomal integral membrane protein, putative	291.033
+Tc.A.H.Bin_CTG000243	retrotransposon hot spot (RHS) protein, putative	56
+Tc.A.H.Bin_CTG000016	unspecified product	120
+Tc.A.H.Bin_CTG000030	variant surface glycoprotein (VSG, atypical), putative	31.9
+Tc.A.H.Bin_CTG000017	hypothetical protein	4
+Tc.A.H.Bin_CTG000245	expression site-associated gene (ESAG) protein, putative	28
+Tc.A.H.Bin_CTG000018	hypothetical protein, conserved	5
+Tc.A.H.Bin_CTG000031	variant surface glycoprotein (VSG, atypical), putative	4
+Tc.A.H.Bin_CTG000019	Adenylate and Guanylate cyclase catalytic domain containing protein, putative	42.8889
+Tc.A.H.Bin_CTG000032	expression site-associated gene (ESAG) protein, putative	154.909
+Tc.A.H.Bin_CTG000260	conserved protein, unknown function	72.5455
+Tc.A.H.Bin_CTG000247	hypothetical protein, conserved	156
+Tc.A.H.Bin_CTG000033	Trypanosomal VSG domain containing protein, putative	1
+Tc.A.H.Bin_CTG000261	hypothetical protein, conserved	102.5
+Tc.A.H.Bin_CTG000248	hypothetical protein	2
+Tc.A.H.Bin_CTG000034	retrotransposon hot spot (RHS) protein, putative	56.5769
+Tc.A.H.Bin_CTG000035	hypothetical protein, conserved	153.4
+Tc.A.H.Bin_CTG000263	hypothetical protein, conserved	299.5
+Tc.A.H.Bin_CTG000036	hypothetical protein, conserved	222.194
+Tc.A.H.Bin_CTG000264	Endonuclease-reverse transcriptase, putative	1.33333
+Tc.A.H.Bin_CTG000050	hypothetical protein, conserved	216.6
+Tc.A.H.Bin_CTG000051	Adenylate and Guanylate cyclase catalytic domain containing protein, putative	308.8
+Tc.A.H.Bin_CTG000038	hypothetical protein, conserved	0
+Tc.A.H.Bin_CTG000052	hypothetical protein, conserved	1.2
+Tc.A.H.Bin_CTG000039	variant surface glycoprotein (VSG, atypical), putative	1
+Tc.A.H.Bin_CTG000280	Trypanosomal VSG domain containing protein, putative	0.333333
+Tc.A.H.Bin_CTG000053	Trypanosomal VSG domain containing protein, putative	1233.67
+Tc.A.H.Bin_CTG000301	histone H2B, putative	400.333
+Tc.A.H.Bin_CTG000268	Trypanosomal VSG domain containing protein, putative	2
+Tc.A.H.Bin_CTG000054	hypothetical protein, conserved	6
+Tc.A.H.Bin_CTG000302	Trypanosomal VSG domain containing protein, putative	466.6
+Tc.A.H.Bin_CTG000269	Trypanosomal VSG domain containing protein, putative	18
+Tc.A.H.Bin_CTG000055	hypothetical protein, conserved	2219.2
+Tc.A.H.Bin_CTG000303	Kinesin motor domain containing protein, putative	13.5
+Tc.A.H.Bin_CTG000056	hypothetical protein, conserved	41.5
+Tc.A.H.Bin_CTG000304	Trypanosomal VSG domain containing protein, putative	10.8
+Tc.A.H.Bin_CTG000284	Elongation factor Tu GTP binding domain containing protein, putative	242.625
+Tc.A.H.Bin_CTG000070	variant surface glycoprotein (VSG, atypical), putative	0.0769231
+Tc.A.H.Bin_CTG000057	Papain family cysteine protease, putative	1428.83
+Tc.A.H.Bin_CTG000305	variant surface glycoprotein (VSG, atypical), putative	1.36364
+Tc.A.H.Bin_CTG000285	Elongation factor Tu domain 2/Elongation factor Tu C-terminal domain containing protein, putative	489.2
+Tc.A.H.Bin_CTG000071	variant surface glycoprotein (VSG, atypical), putative	1.33333
+Tc.A.H.Bin_CTG000058	Trypanosomal VSG domain containing protein, putative	115.533
+Tc.A.H.Bin_CTG000286	Trypanosomal VSG domain containing protein, putative	0
+Tc.A.H.Bin_CTG000072	variant surface glycoprotein (VSG, atypical), putative	0
+Tc.A.H.Bin_CTG000059	variant surface glycoprotein (VSG), putative	1714
+Tc.A.H.Bin_CTG000307	unspecified product	597
+Tc.A.H.Bin_CTG000073	expression site-associated gene (ESAG) protein, putative	412.125
+Tc.A.H.Bin_CTG000321	thymidine kinase, putative	36
+Tc.A.H.Bin_CTG000288	hypothetical protein, conserved	416.25
+Tc.A.H.Bin_CTG000074	Trypanosomal VSG domain containing protein, putative	723.833
+Tc.A.H.Bin_CTG000322	variant surface glycoprotein (VSG), putative	23.75
+Tc.A.H.Bin_CTG000309	hypothetical protein	38
+Tc.A.H.Bin_CTG000289	Papain family cysteine protease, putative	832.333
+Tc.A.H.Bin_CTG000075	hypothetical protein, conserved	81.5714
+Tc.A.H.Bin_CTG000323	Trypanosomal VSG domain containing protein, putative	93.3
+Tc.A.H.Bin_CTG000076	hypothetical protein, conserved	0
+Tc.A.H.Bin_CTG000324	hypothetical protein, conserved	93.3333
+Tc.A.H.Bin_CTG000110	hypothetical protein, conserved	0
+Tc.A.H.Bin_CTG000090	Trypanosomal VSG domain containing protein, putative	2.33333
+Tc.A.H.Bin_CTG000325	hypothetical protein	104.917
+Tc.A.H.Bin_CTG000111	variant surface glycoprotein (VSG, atypical), putative	12
+Tc.A.H.Bin_CTG000078	variant surface glycoprotein (VSG, atypical), putative	33.0714
+Tc.A.H.Bin_CTG000326	Tubulin C-terminal domain containing protein, putative	3767.62
+Tc.A.H.Bin_CTG000092	retrotransposon hot spot (RHS) protein, putative	80.1481
+Tc.A.H.Bin_CTG000079	hypothetical protein, conserved	1.26667
+Tc.A.H.Bin_CTG000340	hypothetical protein, conserved	379.4
+Tc.A.H.Bin_CTG000327	argonaute-like protein	752
+Tc.A.H.Bin_CTG000093	Adenylate and Guanylate cyclase catalytic domain containing protein, putative	32.3333
+Tc.A.H.Bin_CTG000114	hypothetical protein, conserved	41
+Tc.A.H.Bin_CTG000094	hypothetical protein, conserved	92.4
+Tc.A.H.Bin_CTG000329	hypothetical protein, conserved	0
+Tc.A.H.Bin_CTG000115	ADP-ribosylation factor GTPase activating protein, putative	378.1
+Tc.A.H.Bin_CTG000343	PACRGB	357.136
+Tc.A.H.Bin_CTG000116	hypothetical protein, conserved	202.429
